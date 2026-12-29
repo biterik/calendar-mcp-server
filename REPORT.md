@@ -1,21 +1,21 @@
 # biterik/calendar-mcp-server — repo vitals
 
 ![stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2Fcalendar-mcp-server%2Fvitals%2Fbadge%2Fstars.json) ![views/week](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2Fcalendar-mcp-server%2Fvitals%2Fbadge%2Fviews-week.json) 
-_Updated 2026-12-28T11:50:18Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
+_Updated 2026-12-29T11:17:16Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
 
 | | |
 |---|---|
 | Repository created | 2026-07-13 |
-| Tracked by repo-vitals since | 2026-07-21 (161 days)³ |
+| Tracked by repo-vitals since | 2026-07-21 (162 days)³ |
 
 
 ## Summary
 
 | Metric | 30 d | 90 d | 365 d |
 |---|---:|---:|---:|
-| Views | 1 | 5 | 10 |
-| Unique visitors¹ | 1 | 5 | 10 |
-| Clones | 236 | 724 | 1043 |
+| Views | 1 | 4 | 10 |
+| Unique visitors¹ | 1 | 4 | 10 |
+| Clones | 225 | 710 | 1047 |
 | Stars gained | 0 | 0 | 0 |
 | Release downloads gained | 0 | 0 | 0 |
 
@@ -23,14 +23,14 @@ _Updated 2026-12-28T11:50:18Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 
 ## Since tracking began
 
-Everything recorded so far, from 2026-07-21 (161 days) — the total, and the same total expressed as an average rate.
+Everything recorded so far, from 2026-07-21 (162 days) — the total, and the same total expressed as an average rate.
 
 | Metric | Total | Average / 30 d |
 |---|---:|---:|
 | Views | 10 | 1.9 |
 | Unique visitors¹ | 10 | 1.9 |
-| Clones | 1043 | 194.3 |
-| Unique cloners¹ | 701 | 130.6 |
+| Clones | 1047 | 193.9 |
+| Unique cloners¹ | 704 | 130.4 |
 | Stars gained | 0 | 0.0 |
 | Release downloads gained | 0 | 0.0 |
 
@@ -39,14 +39,14 @@ Averages are the total divided by days tracked, times 30 — not a projection.
 ## Trends — last 30 days
 
 ```
-views  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁·  (1 total)
-clones ▅▂▂▅▂▁▂▆▁▅▄▂▂█▂▁▅▂▂▁▂▂▅▃▁▅▅▅▂·  (236 total)
+views  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁·  (1 total)
+clones ▂▂▅▂▁▂▆▁▅▄▂▂█▂▁▅▂▂▁▂▂▅▃▁▅▅▅▂▂·  (225 total)
 ```
 
 ('·' = day without data)
 
 Stars: **0** (+0 in 30 d, +0 in 7 d)
-**Conversion funnel (30 d):** 1 unique visitors → 151 unique cloners → 0 stars gained → 0 downloads gained
+**Conversion funnel (30 d):** 1 unique visitors → 144 unique cloners → 0 stars gained → 0 downloads gained
 
 ## Where visitors come from (14-day window)
 
@@ -79,7 +79,7 @@ Interactive dashboard: [index.html](index.html) on this branch (raw URLs don't
 render HTML — view it via GitHub Pages on the vitals branch, the repo-vitals
 hub, or locally: `git clone -b vitals … && python -m http.server`).
 A copy of this report named with the repo and today's date lives at
-[reports/biterik-calendar-mcp-server-2026-12-28.md](reports/biterik-calendar-mcp-server-2026-12-28.md)
+[reports/biterik-calendar-mcp-server-2026-12-29.md](reports/biterik-calendar-mcp-server-2026-12-29.md)
 — safe to download standalone.
 
 <sub>[repo-vitals](https://github.com/biterik/repo-vitals) by Erik Bitzek —
